@@ -1,0 +1,12 @@
+{
+  "name": "roost",
+  "version": "0.1.0",
+  "description": "Family info screen for an iPad: today's events, weather, chores.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node --watch server/index.js",
+    "start": "node server/index.js"
+  }
+}
