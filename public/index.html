@@ -5,21 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#000000">
   <title>Roost</title>
-  <style>
-    html, body { margin: 0; height: 100%; background: #111; color: #f5f5f5;
-      font-family: -apple-system, system-ui, sans-serif; }
-    main { height: 100%; display: grid; place-items: center; text-align: center; }
-    h1 { font-size: 6rem; font-weight: 600; margin: 0; }
-    p { color: #888; font-size: 1.5rem; }
-  </style>
+  <link rel="stylesheet" href="today.css">
 </head>
 <body>
   <main>
-    <div>
-      <h1>Roost</h1>
-      <p>Edit a file in public/ and this page reloads.</p>
-    </div>
+    <header>
+      <div id="clock" class="clock"></div>
+      <div id="date" class="date"></div>
+    </header>
+    <section id="allday" class="allday" hidden></section>
+    <section id="events" class="events" aria-live="polite"></section>
+    <div id="empty" class="empty" hidden>Nothing else today</div>
   </main>
+  <script type="module" src="today.js"></script>
 </body>
 </html>
